@@ -86,12 +86,6 @@ Los siguientes nombres se muestran como parte del inventario profesional. Los re
 
 Mi actividad se puede consultar en el [perfil de GitHub](https://github.com/Deansanchez-Code), donde se encuentra el calendario nativo de contribuciones.
 
-Para que el calendario también contabilice la actividad de repositorios privados sin revelar nombres, código ni detalles, activa **Contribution settings → Private contributions** desde tu perfil. GitHub anonimiza esa actividad para las personas que no tienen acceso a esos repositorios.
-
-[Cómo mostrar contribuciones privadas en el perfil — documentación oficial de GitHub](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements)
-
-> No se muestran cifras fijas de commits o aportes en este README: el calendario de GitHub es la fuente dinámica y verificable de la actividad. Las tarjetas externas de estadísticas pueden limitarse a repositorios públicos o requerir una instancia propia y un token para contar actividad privada.
-
 ---
 
 ## 🎯 Intereses tecnológicos | Areas of interest
