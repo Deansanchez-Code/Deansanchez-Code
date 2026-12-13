@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-header.webp" alt="Deivis Andrés Sánchez — Software Development, IT Infrastructure and Digital Transformation" width="100%" />
+  <img src="./assets/profile-overview.png" alt="Perfil profesional de Deivis Andrés Sánchez: desarrollo de software, infraestructura TI y transformación digital" width="100%" />
 </div>
 
 <div align="center">
@@ -49,27 +49,48 @@ I am a technology-focused professional working across software development, IT i
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<sub>Las tecnologías mostradas corresponden a herramientas identificadas en mis proyectos y áreas de exploración; no implican el mismo nivel de dominio en todas ellas.</sub>
+<sub>Las tecnologías corresponden a herramientas identificadas en mis proyectos y áreas de exploración; no implican el mismo nivel de dominio en todas ellas.</sub>
 
 ---
 
-## 🚀 Proyecto destacado | Featured project
+## 🚀 Portafolio de proyectos | Project portfolio
 
-### [Mesa de Soporte Técnico](https://github.com/Deansanchez-Code/mesa-soporte-tecnico)
+Actualmente, mi cuenta reúne **9 repositorios: 2 públicos y 7 privados**. El inventario siguiente fue verificado el 13 de diciembre de 2026.
 
-Plataforma para gestionar tickets de soporte, asignación de ambientes y reservas de auditorios. Su estructura organiza la lógica por funcionalidades y utiliza Next.js, TypeScript y Supabase.
+### Repositorios públicos | Public repositories
 
-A platform for handling support tickets, environment assignments, and auditorium reservations. Its codebase is organized by features and uses Next.js, TypeScript, and Supabase.
+| Repositorio | Descripción |
+|---|---|
+| [mesa-soporte-tecnico](https://github.com/Deansanchez-Code/mesa-soporte-tecnico) | Gestión de tickets de soporte, asignación de ambientes y reservas de auditorios. |
+| [Deansanchez-Code](https://github.com/Deansanchez-Code/Deansanchez-Code) | Repositorio que contiene este perfil profesional. |
 
-**Más información | More information:** [Repositorio en GitHub](https://github.com/Deansanchez-Code/mesa-soporte-tecnico)
+### Repositorios privados | Private repositories
+
+Los siguientes nombres se muestran como parte del inventario profesional. Los repositorios continúan privados; no se enlaza ni se expone su código o documentación.
+
+| Repositorio | Visibilidad |
+|---|---|
+| `antigravity-skills` | 🔒 Privado |
+| `certifirmaplus` | 🔒 Privado |
+| `CertiFirma_Plus` | 🔒 Privado |
+| `dashdev` | 🔒 Privado |
+| `diagnosticodesarrolloweb` | 🔒 Privado |
+| `generadordecontratos` | 🔒 Privado |
+| `SENAControlAcceso` | 🔒 Privado |
+
+**Mi sitio profesional:** [dashdev.dev](https://dashdev.dev)
 
 ---
 
-## 🌐 Mi sitio web | My website
+## 📈 Actividad y contribuciones | Activity & contributions
 
-Conoce más sobre mi trabajo, servicios y proyectos en **[dashdev.dev](https://dashdev.dev)**.
+Mi actividad se puede consultar en el [perfil de GitHub](https://github.com/Deansanchez-Code), donde se encuentra el calendario nativo de contribuciones.
 
-Explore my work, services, and projects at **[dashdev.dev](https://dashdev.dev)**.
+Para que el calendario también contabilice la actividad de repositorios privados sin revelar nombres, código ni detalles, activa **Contribution settings → Private contributions** desde tu perfil. GitHub anonimiza esa actividad para las personas que no tienen acceso a esos repositorios.
+
+[Cómo mostrar contribuciones privadas en el perfil — documentación oficial de GitHub](https://docs.github.com/en/account-and-profile/how-tos/contribution-settings/manage-visibility-settings-for-private-contributions-and-achievements)
+
+> No se muestran cifras fijas de commits o aportes en este README: el calendario de GitHub es la fuente dinámica y verificable de la actividad. Las tarjetas externas de estadísticas pueden limitarse a repositorios públicos o requerir una instancia propia y un token para contar actividad privada.
 
 ---
 
@@ -81,33 +102,17 @@ Explore my work, services, and projects at **[dashdev.dev](https://dashdev.dev)*
 - Digital transformation and process automation.
 - Data analytics and business intelligence.
 - AI-assisted development and agentic workflows.
-
----
-
-## 📊 GitHub en cifras | GitHub at a glance
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Deansanchez-Code&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=transparent)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Deansanchez-Code&layout=compact&hide_border=true&theme=transparent)
-
-</div>
-
-<sub>Las tarjetas anteriores consultan estadísticas dinámicas de GitHub; su disponibilidad depende del servicio externo que las genera.</sub>
+- DevOps, cloud services, and platform engineering.
 
 ---
 
 ## 🤝 Conectemos | Let's connect
 
-¿Tienes una idea, un proyecto tecnológico o una oportunidad de colaboración? Visita mi sitio web o mi perfil de GitHub.
+¿Tienes una idea, un proyecto tecnológico o una oportunidad de colaboración? Conoce mi trabajo en [dashdev.dev](https://dashdev.dev) o visita mi [perfil de GitHub](https://github.com/Deansanchez-Code).
 
-Have an idea, a technology project, or a collaboration opportunity? Visit my website or GitHub profile.
+Have an idea, a technology project, or a collaboration opportunity? Explore my work at [dashdev.dev](https://dashdev.dev) or visit my [GitHub profile](https://github.com/Deansanchez-Code).
 
 <div align="center">
-
-[![DashDev](https://img.shields.io/badge/Visita_DashDev-dashdev.dev-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://dashdev.dev)
-[![GitHub](https://img.shields.io/badge/Follow_on_GitHub-Deansanchez--Code-181717?style=for-the-badge&logo=github)](https://github.com/Deansanchez-Code)
 
 **Aprender · Construir · Mejorar continuamente**  
 *Learn · Build · Improve continuously*
