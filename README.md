@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-overview.png" alt="Perfil profesional de Deivis Andrés Sánchez: desarrollo de software, infraestructura TI y transformación digital" width="100%" />
+  <img src="./assets/profile-overview.png" alt="Deivis Andrés Sánchez — desarrollo de software, infraestructura TI y transformación digital" width="100%" />
 </div>
 
 <div align="center">
@@ -40,40 +40,62 @@ I am a technology professional focused on software development, IT infrastructur
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-**Backend, datos y calidad | Backend, data & quality**
+**Backend, datos y generación documental | Backend, data & document generation**
 
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![PDF Lib](https://img.shields.io/badge/pdf--lib-DC2626?style=flat-square)
+![QR Code](https://img.shields.io/badge/QR_Code-111827?style=flat-square)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square)
+
+**Calidad, control de versiones y automatización | Quality, version control & automation**
+
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-
-**Control de versiones y automatización | Version control & automation**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<sub>Las tecnologías se relacionan con herramientas utilizadas en proyectos y áreas de exploración; no representan necesariamente el mismo nivel de dominio en todas ellas.</sub>
+<sub>Las tecnologías se relacionan con herramientas utilizadas en mis proyectos y áreas de exploración; no representan necesariamente el mismo nivel de dominio en todas ellas.</sub>
 
 ---
 
 ## 🚀 Proyectos destacados | Featured projects
 
-### 1. Gestión de Ambientes, Reservas y Soporte TIC
+### 1. Gestión de Ambientes y Reservas CADPH – SENA
 
-[![Repository](https://img.shields.io/badge/GitHub-gestionreservascadph-181717?style=flat-square&logo=github)](https://github.com/Deansanchez-Code/gestionreservascadph)
+<div>
+  <img src="./assets/gestion-ambientes-icon.png" alt="Icono de Gestión de Ambientes y Reservas" width="112" align="left" />
+  <p>Plataforma web institucional y aplicación web progresiva (PWA) que integra la programación y administración de ambientes especiales y de formación con la gestión de reservas, solicitudes de soporte técnico TIC, inventario de activos, turnos operativos y una base de conocimiento. Incluye flujos de aprobación para determinadas reservas y seguimiento de solicitudes para apoyar la operación del centro.</p>
+  <p><strong>Stack:</strong> Next.js · React · TypeScript · Tailwind CSS · Supabase · PWA.</p>
+  <p><a href="https://github.com/Deansanchez-Code/gestionreservascadph">Ver repositorio público</a></p>
+</div>
+<br clear="left" />
 
-Plataforma web que integra la gestión de reservas de espacios, solicitudes de soporte técnico, turnos operativos, trazabilidad de activos tecnológicos y una base de conocimiento. Incluye flujos de aprobación y herramientas para organizar la operación y el seguimiento de solicitudes.
+### 2. CertiFirma Plus
 
-**Stack:** Next.js · React · TypeScript · Tailwind CSS · Supabase · PWA.
+<div>
+  <img src="./assets/certifirma-plus-icon.png" alt="Icono original de CertiFirma Plus" width="112" align="left" />
+  <p>Plataforma SaaS de marca blanca orientada a la expedición, configuración y maquetación de certificaciones laborales, con gestión de firmas digitalizadas y mecanismos de verificación pública. Incorpora recursos de autenticidad documental como códigos QR, huellas criptográficas SHA-256 y elementos gráficos de seguridad; también contempla administración organizacional y gestión de colaboradores.</p>
+  <p><strong>Stack:</strong> Next.js · React · TypeScript · Tailwind CSS · pdf-lib · QR Code · Zod · Vitest.</p>
+  <p><sub>Repositorio privado · Código fuente no público</sub></p>
+</div>
+<br clear="left" />
 
-### 2. DashDev Studio — Sitio profesional
+---
 
-[![Website](https://img.shields.io/badge/Visitar-dashdev.dev-0A84FF?style=flat-square&logo=googlechrome&logoColor=white)](https://dashdev.dev)
+## 🌐 Sitio profesional | Professional website
 
-Sitio profesional orientado a presentar servicios y soluciones de desarrollo de software, automatización y sistemas digitales, con una experiencia visual moderna y adaptable.
+**[DashDev Studio — dashdev.dev](https://dashdev.dev)**
 
-**Stack:** Astro · Tailwind CSS · Three.js · GSAP.
+Sitio profesional para presentar soluciones de desarrollo de software, automatización y sistemas digitales, construido con Astro, Tailwind CSS, Three.js, GSAP y Lenis.
 
-Los demás proyectos de desarrollo se mantienen en repositorios privados y no se enlazan desde este perfil.
+---
+
+## 📁 Portafolio y repositorios | Portfolio & repositories
+
+Mi cuenta reúne actualmente **9 repositorios: 2 públicos y 7 privados**. Los proyectos privados se mantienen protegidos y no se enlaza su código ni su documentación interna.
+
+Consulta los proyectos públicos desde mi [perfil de GitHub](https://github.com/Deansanchez-Code).
 
 ---
 
